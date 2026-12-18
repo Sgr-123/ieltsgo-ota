@@ -1,17 +1,29 @@
 {
-  "versionCode": 9,
-  "versionName": "4.28",
+  "versionCode": 10,
+  "versionName": "4.29",
   "date": "2026-12-18",
   "notes": [
-    "手机端不再一启动就后台重合成所有旧文章，只合成当前文章/当前口音",
-    "自建文章的朗读界面改成与推荐材料一致：一键朗读全文 + 播放器 + 原文对照"
+    "切换音色时立即中止上一套还没合成完的任务，不再排在旧任务后面干等",
+    "保留 V4.28 的同步更新：启动不再后台重算旧文章，自建文章朗读界面与推荐材料一致"
   ],
   "files": [
     {
       "path": "js/app.js",
-      "size": 293354,
-      "md5": "9462cf6004e91356349432e8a67362f8",
-      "urls": ["https://aka.doubaocdn.com/s/qrtUWyUdL5"]
+      "size": 293410,
+      "md5": "73ddeebac6ceed3be7ee80357c0f54e3",
+      "urls": ["https://aka.doubaocdn.com/s/H3fgXItX9A"]
+    },
+    {
+      "path": "js/tts-android.js",
+      "size": 7287,
+      "md5": "d79c527c52af62843748b855573d4c49",
+      "urls": ["https://aka.doubaocdn.com/s/d4X28MQ52w"]
+    },
+    {
+      "path": "js/ingest.js",
+      "size": 31574,
+      "md5": "ab996b5b0fe226068493e469fc51d68e",
+      "urls": ["https://aka.doubaocdn.com/s/BeN03bBvCy"]
     },
     {
       "path": "css/style.css",
