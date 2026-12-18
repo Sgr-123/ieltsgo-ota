@@ -1,0 +1,23 @@
+{
+  "versionCode": 5,
+  "versionName": "4.25",
+  "date": "2026-12-18",
+  "notes": [
+    "优化手机端运行稳定性",
+    "「我的」页版本号升级为 V4.25（用于验证 OTA 在线更新流程）"
+  ],
+  "files": [
+    {
+      "path": "js/app.js",
+      "size": 295199,
+      "md5": "682cbcfec8a19e4d278c9dc6c5e05796",
+      "urls": ["https://aka.doubaocdn.com/s/hUQthxGEB8"]
+    },
+    {
+      "path": "css/style.css",
+      "size": 94579,
+      "md5": "1f38dd24c423e56d85102be236ddb3e1",
+      "urls": ["https://aka.doubaocdn.com/s/UxaAEBJ8RE"]
+    }
+  ]
+}
